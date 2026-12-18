@@ -18,4 +18,16 @@ jobs:
         run: npm install
       - name: running tests
         run: npm test
-        
+  build:
+    runs-on: ubuntu-slim
+    steps:
+      - name: getting my codes first
+        uses: actions/checkout@v4
+      - name: installing dependencies
+        uses: actions/setup-node@v3
+        with:
+          node-version: '22.15.1'
+      - name: installing dependencies
+        run: npm install
+      - name: start my app
+        run: npm start
